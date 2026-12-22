@@ -1,3 +1,5 @@
+![Reform](Sources/ReformCore/Resources/reform.webp)
+
 # Reform
 
 A lightweight, native macOS menu bar file converter inspired by [FileConverter](https://github.com/Tichau/FileConverter), designed to stay simple, fast, and unobtrusive in your menu bar.
