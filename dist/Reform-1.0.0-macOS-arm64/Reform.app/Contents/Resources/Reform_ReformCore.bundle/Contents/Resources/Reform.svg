@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+<title id="title">Reform — blue folder with script r</title>
+<defs>
+<linearGradient id="back" x2="0" y2="1"><stop stop-color="#008aff"/><stop offset=".55" stop-color="#0069e3"/><stop offset="1" stop-color="#0057bc"/></linearGradient>
+<linearGradient id="rim" x2="0" y2="1"><stop stop-color="#62ceff"/><stop offset=".14" stop-color="#0087ff"/><stop offset="1" stop-color="#0059bf"/></linearGradient>
+<linearGradient id="sheet" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#f5f8fc"/><stop offset="1" stop-color="#c4dcf2"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#05acff" stop-opacity=".54"/><stop offset=".23" stop-color="#00a0fa" stop-opacity=".84"/><stop offset=".40" stop-color="#0596f6"/><stop offset=".95" stop-color="#007fe7"/><stop offset="1" stop-color="#0069ce"/></linearGradient>
+<linearGradient id="edge" x2="0" y2="1"><stop stop-color="#b6faff"/><stop offset=".25" stop-color="#50d2ff"/><stop offset="1" stop-color="#109aff" stop-opacity="0"/></linearGradient>
+<path id="tile" d="M151 1H361C408 1 437 4 466 27Q511 62 511 144V368Q511 450 466 485C437 508 408 511 361 511H151C104 511 75 508 46 485Q1 450 1 368V144Q1 62 46 27C75 4 104 1 151 1Z"/>
+<clipPath id="mask"><use xlink:href="#tile"/></clipPath>
+<path id="fold" d="M0 283Q0 194 73 194H175C235 194 231 267 293 267H448Q512 267 512 341V520H0Z"/>
+<path id="script-r" d="M54 438C67 429 80 413 90 397C82 391 91 378 98 381C104 383 102 390 99 394C105 397 116 393 117 400C119 407 104 420 107 426C110 432 127 421 138 411C141 408 144 411 141 414C129 427 106 443 99 431C93 422 104 408 107 403L95 400Q76 429 57 441C54 443 51 441 54 438Z"/>
+</defs>
+<use xlink:href="#tile" fill="url(#back)" stroke="url(#rim)" stroke-width="2"/>
+<g clip-path="url(#mask)">
+<g id="documents">
+<rect x="126" y="67" width="270" height="230" rx="39" transform="rotate(-6 260 182)" fill="#54aefb" stroke="#83caff" stroke-width="2"/>
+<rect x="116" y="72" width="275" height="230" rx="39" transform="rotate(4 255 187)" fill="#80c2ff" stroke="#a9dbff" stroke-width="2"/>
+<rect x="99" y="98" width="314" height="290" rx="41" fill="url(#sheet)"/>
+<path d="M142 154H321M142 233H321" stroke="#d3d5da" stroke-width="21" stroke-linecap="round"/>
+<path d="M142 190H251" stroke="#e6e9ee" stroke-width="18" stroke-linecap="round"/>
+<g stroke="#cdd0d5" stroke-width="4" fill="none"><rect x="347" y="145" width="34" height="34" rx="10"/><rect x="347" y="222" width="34" height="34" rx="10"/></g>
+</g>
+<use xlink:href="#fold" fill="url(#glass)" stroke="url(#edge)" stroke-width="3"/>
+<use xlink:href="#script-r" y="1.6" fill="#53cdff"/>
+<use xlink:href="#script-r" fill="#0054a9"/>
+</g></svg>
